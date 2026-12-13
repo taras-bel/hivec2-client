@@ -1,0 +1,17 @@
+[package]
+name = "hivec2-mobile"
+version = "0.1.0"
+description = "HiveC2 mobile operator console (Tauri v2 + SolidJS)"
+edition = "2021"
+
+[lib]
+name = "hivec2_mobile_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

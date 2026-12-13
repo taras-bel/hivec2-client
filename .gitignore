@@ -1,0 +1,13 @@
+# Build artifacts
+/target/
+*.exe
+*.pdb
+
+# Local verification harness and artifacts (not published)
+verify.ps1
+mock_go_server.py
+protocol_ref/
+check_cargo.ps1
+list_files.ps1
+build_alt.ps1
+README_ADAPTIXCLIENT.md
